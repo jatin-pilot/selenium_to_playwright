@@ -1,0 +1,26 @@
+selenium_to_playwright/
+├─ .github/
+│  └─ workflows/
+│     └─ playwright.yml
+├─ .env.example
+├─ package.json
+├─ tsconfig.json
+├�� playwright.config.ts
+├─ README.md
+├─ plan.md
+├─ src/
+│  ├─ pages/
+│  │  └─ LoginPage.ts
+│  ├─ fixtures/            # optional shared fixtures (empty for now)
+│  └─ utils/
+│     └─ config.ts
+├─ tests/
+│  ├─ ui/
+│  │  ├─ login.spec.ts
+│  │  └─ login-negative.spec.ts
+│  └─ api/
+│     ├─ items-crud.spec.ts
+│     └─ users-schema.spec.ts
+└─ test-data/
+   └─ schemas/
+      └─ user.schema.json

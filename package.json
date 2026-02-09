@@ -1,0 +1,27 @@
+{
+  "name": "selenium_to_playwright",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Migration target: Playwright + TypeScript framework for UI and API tests",
+  "scripts": {
+    "prep": "npx playwright install --with-deps",
+    "type-check": "tsc -p tsconfig.json --noEmit",
+    "build": "tsc -p tsconfig.json --noEmit",
+    "test": "npx playwright test",
+    "test:ui": "npx playwright test tests/ui",
+    "test:api": "npx playwright test tests/api",
+    "test:report": "npx playwright show-report",
+    "codegen": "npx playwright codegen",
+    "lint": "eslint . --ext .ts"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.42.0",
+    "typescript": "^5.6.3",
+    "@types/node": "^20.12.12",
+    "eslint": "^9.13.0",
+    "@typescript-eslint/parser": "^8.8.0",
+    "@typescript-eslint/eslint-plugin": "^8.8.0",
+    "dotenv": "^16.4.5",
+    "ajv": "^8.12.0"
+  }
+}
